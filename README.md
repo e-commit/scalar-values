@@ -7,8 +7,11 @@
 To install scalar-values with Composer just run :
 
 ```bash
-$ composer require ecommit/scalar-values
+$ composer require e-commit/scalar-values
 ```
+
+> **_NOTE:_** Before version 1.4.0, this package was named `ecommit/scalar-values` (same code and PHP namespace):
+> replace it with `e-commit/scalar-values` in your `composer.json`.
 
 ## Usage ##
 
