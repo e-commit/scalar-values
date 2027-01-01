@@ -17,10 +17,9 @@ jobs:
             fail-fast: false
             matrix:
                 include:
-                    -   php-version: '8.1'
+                    -   php-version: '8.2'
                         composer-flags: '--prefer-stable --prefer-lowest'
                         description: 'with lowest'
-                    -   php-version: '8.1'
                     -   php-version: '8.2'
                     -   php-version: '8.3'
                     -   php-version: '8.4'
@@ -38,7 +37,7 @@ jobs:
                         analyze-dependencies: true
 
                     #Static Analysis (min PHP version)
-                    -   php-version: '8.1'
+                    -   php-version: '8.2'
                         description: 'with Static Analysis'
                         static-analysis: true
 
