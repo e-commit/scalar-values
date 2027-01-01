@@ -13,6 +13,9 @@ declare(strict_types=1);
 
 namespace Ecommit\ScalarValues;
 
+/**
+ * @final since e-commit/scalar-values 1.5, it will be final in 2.0.
+ */
 class ScalarValues
 {
     /**
