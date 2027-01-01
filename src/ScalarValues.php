@@ -32,9 +32,12 @@ class ScalarValues
     }
 
     /**
-     * @param array<mixed> $array
+     * @template TKey of array-key
+     * @template TValue
      *
-     * @return array<scalar>
+     * @param array<TKey, TValue> $array
+     *
+     * @return array<TKey, TValue&scalar>
      */
     public static function filterScalarValues(array $array): array
     {

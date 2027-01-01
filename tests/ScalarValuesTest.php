@@ -167,7 +167,7 @@ class ScalarValuesTest extends TestCase
     public function testFilterScalarValuesInputError(mixed $input): void
     {
         $this->expectException(\TypeError::class);
-        ScalarValues::filterScalarValues($input); // @phpstan-ignore argument.type, staticMethod.resultUnused
+        ScalarValues::filterScalarValues($input); // @phpstan-ignore argument.type, argument.templateType, argument.templateType, staticMethod.resultUnused
     }
 
     private static function createStringable(): \Stringable
